@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #faefef;
+  color: #000000;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #feb3b3;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin: 15px;
+}
+
+input[type="date"] {
+  padding: 5px;
+  border: 1px solid #cccccc;
+}
+
+button {
+  padding: 6px 12px;
+  border: 1px solid #ffc4c4;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.card {
+  max-width: 600px;
+  margin: 15px auto;
+  background: #fafafa;
+  border: 1px solid #ffb7e2;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  max-width: 100%;
+  margin-top: 10px;
+  display: block;
+}
+
+.hidden {
+  display: none;
+}
+
+#calendar {
+  max-width: 600px;
+  margin: 20px auto;
+  background: #faefef;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+#calendar h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+#calendar ul {
+  list-style: none;
+  padding: 0;
+}
+
+#calendar li {
+  padding: 4px;
+  border-bottom: 1px solid #ddd;
+}
