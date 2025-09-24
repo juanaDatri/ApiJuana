@@ -1,11 +1,11 @@
 let apiKey = "9exqA807YTJhlprkrSK0oQOmdoelWgAzN17MOT8O";
 
-let dateInput = document.querySelector("dateInput");
-let searchBtn = document.querySelector("searchBtn");
-let titleEl = document.querySelector("title");
-let imageEl = document.querySelector("image");
-let resultCard = document.querySelector("result");
-let calendarList = document.querySelector("calendarList");
+let dateInput = document.getElementById("dateInput");
+let searchBtn = document.getElementById("searchBtn");
+let titleEl = document.getElementById("title");
+let imageEl = document.getElementById("image");
+let resultCard = document.getElementById("result");
+let calendarList = document.getElementById("calendarList");
 
 let savedItems = [];
 
